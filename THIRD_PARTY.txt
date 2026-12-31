@@ -4,6 +4,10 @@ Regional terrain model derived from Mapzen Terrain Tiles (Skadi N52E104).
 Global GMTED2010 and SRTM terrain data courtesy of the U.S. Geological Survey.
 https://github.com/tilezen/joerd/blob/master/docs/attribution.md
 
+Passenger face texture adapted from the portrait by Sofia Luna Cabras, CC0.
+https://commons.wikimedia.org/wiki/File:Hideo_Kojima_at_Cinema_in_piazza_in_Rome_2026.jpg
+The dialogue is fictional. The voice is synthetic and original to the game.
+
 three
 The MIT License
 
