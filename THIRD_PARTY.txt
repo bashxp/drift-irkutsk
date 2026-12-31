@@ -6,7 +6,14 @@ https://github.com/tilezen/joerd/blob/master/docs/attribution.md
 
 Passenger face texture adapted from the portrait by Sofia Luna Cabras, CC0.
 https://commons.wikimedia.org/wiki/File:Hideo_Kojima_at_Cinema_in_piazza_in_Rome_2026.jpg
-The Japanese dialogue and Russian subtitles are fictional. The voice is synthetic and original to the game.
+The Japanese dialogue and Russian subtitles are fictional. The Japanese voice is synthetic and original to the game.
+Arkady Tsaregradtsev character based on user-supplied references including
+https://gl-media.com/Avto/art3472.html
+https://driftalmanac.ru/pilot/tsaregradtsev_arkadiy/championships/rds/2025
+Arkady Tsaregradtsev speech excerpts from interviews by Anatoly Zarubin.
+https://www.youtube.com/watch?v=w9KQ97ybKJw
+https://www.youtube.com/watch?v=Cacm-AQvHls
+The driving reactions are edited for the game. No endorsement is implied.
 
 three
 The MIT License

@@ -6,8 +6,8 @@
   <meta name="theme-color" content="#101a31">
   <link rel="icon" href="./flag.svg">
   <title>Иркутск · Зимний дрифт — Сквер Кирова</title>
-  <script type="module" crossorigin src="./assets/index-C51y3LnU.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-DerAh5s5.css">
+  <script type="module" crossorigin src="./assets/index-pDsh7RM6.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Rv_jFobG.css">
 </head>
 <body>
   <main id="game" class="inside" aria-label="Зимний дрифт в Иркутске">
@@ -55,7 +55,7 @@
       </nav>
     </header>
     <div id="notification" role="status"></div>
-    <div id="dialogue" role="status" hidden><b>Хидео Кодзима</b><span id="remark" lang="ru"></span></div>
+    <div id="dialogue" role="status" hidden><b id="speakerName">Хидео Кодзима</b><span id="remark" lang="ru"></span></div>
     <div id="drift" hidden><span>Занос &nbsp;<span id="angle"></span></span><strong id="points">+0</strong></div>
     <aside id="telemetry" aria-label="Телеметрия" hidden>
       <div class="tSpeed"><span><b id="roadSpeed">0</b> км/ч</span><span id="driven"></span></div>
@@ -88,7 +88,7 @@
     <div id="shifting" hidden><button id="lower" aria-label="Понизить передачу">−</button><button id="higher" aria-label="Повысить передачу">+</button></div>
     <section id="touch" aria-label="Управление">
       <button data-key="KeyQ" id="glance" aria-label="Посмотреть на пассажира" hidden>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12Q12 -3 22 12Q12 27 2 12Z"/><circle cx="12" cy="12" r="3.4"/></svg>Кодзима
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12Q12 -3 22 12Q12 27 2 12Z"/><circle cx="12" cy="12" r="3.4"/></svg><span id="glanceName">Пассажир</span>
       </button>
       <div><button data-key="KeyA" aria-label="Влево">‹</button><button data-key="KeyD" aria-label="Вправо">›</button></div>
       <div><button data-key="ShiftLeft" aria-label="Сцепление">Сцепл.</button><button data-key="Space">Ручник</button><button data-key="KeyS">Тормоз</button><button data-key="KeyW">Газ</button></div>
@@ -126,12 +126,20 @@
           <div class="garage" aria-label="Выбор машины">
             <button id="vaz">ВАЗ-2105</button><button id="mazda">Mazda Roadster ND</button>
           </div>
+          <div class="guest">
+            <label for="guest">Пассажир</label>
+            <select id="guest">
+              <option value="kojima">Хидео Кодзима</option>
+              <option value="arkady">Аркадий Цареградцев</option>
+              <option value="none">Ехать одному</option>
+            </select>
+          </div>
           <div id="subtitlesRow" hidden><span>Субтитры на русском</span><button id="subtitles" aria-pressed="true">Вкл.</button></div>
-          <div id="voiceRow" hidden><span>Японская озвучка<small>Вымышленные реплики · ИИ-озвучка</small></span><button id="voiceToggle">Вкл.</button></div>
+          <div id="voiceRow" hidden><span><span id="language">Японская озвучка</span><small id="voiceInfo">Вымышленные реплики · ИИ-озвучка</small></span><button id="voiceToggle">Вкл.</button></div>
           <label for="musicLevel">Музыка <output id="musicValue">35%</output></label>
           <input type="range" id="musicLevel" min="0" max="100" value="35" step="5">
-          <label for="assist">Помощь в заносе <output id="amount">60%</output></label>
-          <input type="range" id="assist" min="0" max="100" value="60" step="5">
+          <label for="assist">Помощь в заносе <output id="amount">40%</output></label>
+          <input type="range" id="assist" min="0" max="100" value="40" step="5">
           <div><span>Коробка передач</span><button id="transmission" aria-pressed="false">Автомат</button></div>
           <div><span>Графика</span><button id="quality">Высокая</button></div>
         </div>
