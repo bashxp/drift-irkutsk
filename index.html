@@ -6,8 +6,8 @@
   <meta name="theme-color" content="#101a31">
   <link rel="icon" href="./flag.svg">
   <title>Иркутск · Зимний дрифт — Сквер Кирова</title>
-  <script type="module" crossorigin src="./assets/index-pDsh7RM6.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-Rv_jFobG.css">
+  <script type="module" crossorigin src="./assets/index-on_FN_BD.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DgJRtbMR.css">
 </head>
 <body>
   <main id="game" class="inside" aria-label="Зимний дрифт в Иркутске">
@@ -77,6 +77,12 @@
         <span class="units">км/ч</span>
       </div>
     </div>
+    <div id="coachInfo" hidden>
+      <strong>№ 80</strong>
+      <span><b id="busSpeed">0</b> км/ч</span>
+      <span>Занос <b id="busAngle">0°</b></span>
+      <button id="returnToCar" title="Вернуться в машину · 8">За руль</button>
+    </div>
     <aside id="guide">
       <div><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd><span>Движение</span></div>
       <div><kbd>Пробел</kbd><span>Ручник</span></div>
@@ -84,6 +90,7 @@
       <div><kbd>B</kbd><span>Осмотр</span></div>
       <div><kbd>G</kbd><span>Карта</span></div>
       <div><kbd>F</kbd><span>Посадка</span></div>
+      <div id="watchKey"><kbd>8</kbd><span>Автобус</span></div>
     </aside>
     <div id="shifting" hidden><button id="lower" aria-label="Понизить передачу">−</button><button id="higher" aria-label="Повысить передачу">+</button></div>
     <section id="touch" aria-label="Управление">
